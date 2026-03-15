@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pdfplumber
+pymongo
+python-multipart
+spacy
+sentence-transformers
+streamlit
+requests
+python-dotenv
+pymupdf
